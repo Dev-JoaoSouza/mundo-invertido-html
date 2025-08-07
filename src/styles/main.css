@@ -1,0 +1,274 @@
+/*** Main Styles ***/
+
+main {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: calc(100% - 300px);
+}
+
+main::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background: var(--page-background) no-repeat,
+        url("../assets/backgrounds/florest.png") no-repeat;
+    background-size: cover;
+    z-index: -1;
+}
+
+/*** SECTIONS Styles ***/
+
+section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 95px;
+    position: relative;
+}
+
+/*** Section 01 Inverted World ***/
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 5px;
+}
+
+#section-inverted-world {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#section-inverted-world .section-texts {
+    width: 100%;
+}
+
+#section-inverted-world .section-texts h1 {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+#section-inverted-world img {
+    width: 80%;
+    max-width: 380px;
+    margin: 0 auto;
+}
+
+/*** Section 02   Stranger Things Trailer ***/
+
+#section-stranger-things-trailer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    flex-direction: column-reverse;
+    gap: 40px;
+}
+
+#section-stranger-things-trailer .video-frame {
+    background-color: var(--primary-color);
+    width: 90%;
+    max-width: 460px;
+    margin: 0 auto;
+}
+
+#section-stranger-things-trailer .video-frame iframe {
+    width: 100%;
+    position: relative;
+    bottom: 24px;
+    left: 24px;
+    border: 2px solid;
+    border-image: linear-gradient(
+        var(--primary-color),
+        var(--primary-color-contrast)
+    );
+    border-image-slice: 10;
+}
+
+#section-stranger-things-trailer .section-texts {
+    width: 100%;
+    text-align: center;
+}
+
+#section-stranger-things-trailer .section-texts h2 {
+    max-width: 425px;
+    display: inline-block;
+}
+
+/*** Section 03  Stranger Things Gallery ***/
+
+#section-stranger-things-gallery {
+    width: 100%;
+    justify-content: center;
+}
+
+#section-stranger-things-gallery .container {
+    width: 100%;
+}
+
+#section-stranger-things-gallery .container h2 {
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+}
+
+#section-stranger-things-gallery .gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding-left: 20px;
+    justify-content: center;
+}
+
+#section-stranger-things-gallery .gallery-image {
+    width: 250px;
+    height: 250px;
+    outline: 20px solid var(--highlight-color);
+    border: 3px solid var(--primary-color);
+    box-sizing: initial;
+}
+
+#section-stranger-things-gallery .gallery-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 10px solid var(--highlight-color);
+}
+
+/*** Section 04  Dungeons & Dragons Form ***/
+
+#section-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    text-align: center;
+    width: 100%;
+}
+
+#section-form h2 {
+    width: 100%;
+    max-width: 600px;
+}
+
+#section-form .form-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+#section-form .form-content h3 {
+    color: var(--highlight-color);
+    flex-basis: 100%;
+    text-align: center;
+    margin: 0;
+    font-size: 2rem;
+}
+
+#section-form .form-content h3 span {
+    color: var(--primary-color);
+}
+
+#section-form .form-container {
+    flex-basis: 80%;
+    position: relative;
+    margin: 0 auto;
+}
+
+#section-form .form-container form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 24px;
+    background-color: var(--primary-color);
+    color: var(--primary-color-contrast);
+    text-align: left;
+}
+
+#section-form .form-container form button {
+    border: none;
+    background-color: var(--field-background-color);
+    color: var(--primary-color-contrast);
+    max-width: 300px;
+    align-self: center;
+}
+
+#section-form .form-container form button:hover {
+    background-color: var(--primary-color-contrast);
+    color: var(--field-background-color);
+}
+
+/* Responsivide */
+@media screen and (min-width: 730px) {
+    #section-inverted-world .section-texts {
+        width: 50%;
+    }
+    #section-inverted-world .section-texts h1 {
+        text-align: left;
+        margin: 0;
+    }
+    #section-inverted-world img {
+        width: 50%;
+    }
+    #section-inverted-world img {
+        width: 100%;
+    }
+
+    #section-stranger-things-trailer {
+        flex-direction: row;
+        gap: 0px;
+    }
+    #section-stranger-things-trailer .video-frame {
+        width: 48%;
+        margin: 0;
+    }
+    #section-stranger-things-trailer .section-texts {
+        width: 48%;
+        text-align: right;
+    }
+
+    #section-stranger-things-gallery {
+        width: 100%;
+        justify-content: center;
+        background: var(--background-lamp-image) 120% / 50% no-repeat;
+    }
+    #section-stranger-things-gallery .container {
+        width: 100%;
+    }
+    #section-stranger-things-gallery .container h2 {
+        text-align: left;
+    }
+    #section-stranger-things-gallery .gallery-container {
+        justify-content: initial;
+    }
+
+    #section-form .form-content h3 {
+        flex-basis: 30%;
+        text-align: left;
+        font-size: 3rem;
+    }
+    #section-form .form-container {
+        flex-basis: 50%;
+        position: relative;
+        top: -24px;
+        left: -24px;
+        margin: 0;
+    }
+    #section-form .form-container::after {
+        content: "";
+        background-color: var(--highlight-color);
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        top: 24px;
+        left: 24px;
+        z-index: -1;
+    }
+}
