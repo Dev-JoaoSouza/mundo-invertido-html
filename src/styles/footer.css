@@ -2,7 +2,7 @@
 
 footer {
     width: 100%;
-    padding: 20px 0;
+    padding: 20px 0 0;
     background-color: var(--footer-background-color);
     text-align: center;
     display: flex;
@@ -38,14 +38,14 @@ footer .footer-container a {
     padding: 5px 10px;
 }
 
-footer p {
+footer .footer-container p {
     max-width: 700px;
     margin-bottom: 24px;
 }
 
-footer img {
-    position: relative;
-    z-index: 2;
+footer .footer-container p:nth-of-type(2) {
+    font-size: 0.8rem;
+    margin-bottom: 0px;
 }
 
 footer::before,
